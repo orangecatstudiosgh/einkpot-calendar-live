@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "date": "2027-09-22",
-  "revision": "7e606d1cc22376ad",
+  "revision": "e6c0a51c6d22d15f",
   "width": 480,
   "height": 800,
   "bytes": 48000,
   "ink": "black",
-  "sha256": "7e606d1cc22376ad0af3d0f8f8c2f4da0e745dc705b716cce53c8110b173fa83",
+  "sha256": "e6c0a51c6d22d15f98558aa755face8764a3391abbf04f04e8b93b4a6b22302b",
   "bitmap_url": "https://raw.githubusercontent.com/orangecatstudiosgh/einkpot-calendar-live/main/pages/2027-09-22/page.bin"
 }
