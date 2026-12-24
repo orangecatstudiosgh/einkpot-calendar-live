@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "date": "2027-12-20",
+  "revision": "44cc846480ed361d",
+  "width": 480,
+  "height": 800,
+  "bytes": 48000,
+  "ink": "black",
+  "sha256": "44cc846480ed361de0299fbaa11a4b8c979f38ddf8ee4deb7fe0288f7ec34b59",
+  "bitmap_url": "https://raw.githubusercontent.com/orangecatstudiosgh/einkpot-calendar-live/main/pages/2027-12-20/page.bin"
+}

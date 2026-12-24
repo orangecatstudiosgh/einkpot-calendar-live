@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "first_date": "2026-12-24",
+  "last_date": "2027-12-31",
+  "count": 373,
+  "template": "retro-chinese-calendar-v1",
+  "sources": {
+    "lunar": "Hong Kong Observatory open data",
+    "hijri": "MUIS Singapore Islamic Calendar 2026–2027",
+    "traditional": "6tail/lunar-python 1.5.0 (one traditional calculation system)"
+  }
+}
