@@ -5,6 +5,7 @@
   "count": 373,
   "template": "retro-chinese-calendar-v1",
   "sources": {
+    "singapore_public_holidays": "Singapore Ministry of Manpower official 2026–2027 lists",
     "lunar": "Hong Kong Observatory open data",
     "hijri": "MUIS Singapore Islamic Calendar 2026–2027",
     "traditional": "6tail/lunar-python 1.5.0 (one traditional calculation system)"

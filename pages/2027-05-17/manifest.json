@@ -5,7 +5,7 @@
   "width": 480,
   "height": 800,
   "bytes": 48000,
-  "ink": "black",
+  "ink": "red",
   "sha256": "ccc3ef1408098b9fdc671130fdf59fb77f69050887184eac9c197a1b142c6e14",
   "bitmap_url": "https://raw.githubusercontent.com/orangecatstudiosgh/einkpot-calendar-live/main/pages/2027-05-17/page.bin?rev=ccc3ef1408098b9f"
 }
