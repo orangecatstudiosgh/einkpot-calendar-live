@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "date": "2027-02-28",
-  "revision": "95aad73fcf9f080d",
+  "revision": "cfdbd07063df4cea-english-almanac-v1",
   "width": 480,
   "height": 800,
   "bytes": 48000,
   "ink": "red",
-  "sha256": "95aad73fcf9f080d58a1d99213063914f78d68bb437f81f676be9c1ef579b390",
-  "bitmap_url": "https://raw.githubusercontent.com/orangecatstudiosgh/einkpot-calendar-live/main/pages/2027-02-28/page.bin?rev=95aad73fcf9f080d"
+  "sha256": "cfdbd07063df4ceac104434905795e15b6f6c4fabe696c5a65229f661c026f5f",
+  "bitmap_url": "https://raw.githubusercontent.com/orangecatstudiosgh/einkpot-calendar-live/main/pages/2027-02-28/page.bin?rev=cfdbd07063df4cea-english-almanac-v1"
 }
