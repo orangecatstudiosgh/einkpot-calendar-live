@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "date": "2026-12-25",
-  "revision": "905282d65e3d3e5e-quiet-practice-korean-nunchi-v3",
+  "revision": "bce0aa2186fd13f6-good-life-christmas-film-red-v3",
   "width": 480,
   "height": 800,
   "bytes": 48000,
-  "ink": "black",
-  "sha256": "905282d65e3d3e5e66db4aae4510626efe3c26c5d59300bc13d815c1c89c4217",
-  "bitmap_url": "https://raw.githubusercontent.com/orangecatstudiosgh/einkpot-calendar-live/main/pages/2026-12-25/page.bin?rev=905282d65e3d3e5e-quiet-practice-korean-nunchi-v3"
+  "ink": "red",
+  "sha256": "bce0aa2186fd13f6b61988758eca9b5e40b02ea5738af47ab8f1aac6875ac37f",
+  "bitmap_url": "https://raw.githubusercontent.com/orangecatstudiosgh/einkpot-calendar-live/main/pages/2026-12-25/page.bin?rev=bce0aa2186fd13f6-good-life-christmas-film-red-v3"
 }
