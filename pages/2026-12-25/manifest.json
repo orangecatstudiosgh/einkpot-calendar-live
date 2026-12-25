@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "date": "2026-12-25",
-  "revision": "bce0aa2186fd13f6-good-life-christmas-film-red-v3",
+  "revision": "e3489e2d31e36973-einkpot-daily-christmas-irwin-v1",
   "width": 480,
   "height": 800,
   "bytes": 48000,
   "ink": "red",
-  "sha256": "bce0aa2186fd13f6b61988758eca9b5e40b02ea5738af47ab8f1aac6875ac37f",
-  "bitmap_url": "https://raw.githubusercontent.com/orangecatstudiosgh/einkpot-calendar-live/main/pages/2026-12-25/page.bin?rev=bce0aa2186fd13f6-good-life-christmas-film-red-v3"
+  "sha256": "e3489e2d31e369734031f14492980b398a312aef02bac182d7e2533c5dd4f235",
+  "bitmap_url": "https://raw.githubusercontent.com/orangecatstudiosgh/einkpot-calendar-live/main/pages/2026-12-25/page.bin?rev=e3489e2d31e36973-einkpot-daily-christmas-irwin-v1"
 }
