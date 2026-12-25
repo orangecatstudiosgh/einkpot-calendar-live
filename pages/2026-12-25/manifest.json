@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "date": "2026-12-25",
-  "revision": "b35a406d22840ff8",
+  "revision": "5bff2ec3856869eb-bus-v2",
   "width": 480,
   "height": 800,
   "bytes": 48000,
-  "ink": "red",
-  "sha256": "b35a406d22840ff8a4b45486347b9b889676c50df19135a8bc9978404c11504e",
-  "bitmap_url": "https://raw.githubusercontent.com/orangecatstudiosgh/einkpot-calendar-live/main/pages/2026-12-25/page.bin?rev=b35a406d22840ff8"
+  "ink": "black",
+  "sha256": "5bff2ec3856869eb99f645af98795a8c77a94b0a6338dd4263de857ff33be323",
+  "bitmap_url": "https://raw.githubusercontent.com/orangecatstudiosgh/einkpot-calendar-live/main/pages/2026-12-25/page.bin?rev=5bff2ec3856869eb-bus-v2"
 }
