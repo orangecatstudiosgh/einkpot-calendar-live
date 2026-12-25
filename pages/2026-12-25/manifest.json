@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "date": "2026-12-25",
-  "revision": "e3489e2d31e36973-einkpot-daily-christmas-irwin-v1",
+  "revision": "95e928bec005a301-english-almanac-v4",
   "width": 480,
   "height": 800,
   "bytes": 48000,
   "ink": "red",
-  "sha256": "e3489e2d31e369734031f14492980b398a312aef02bac182d7e2533c5dd4f235",
-  "bitmap_url": "https://raw.githubusercontent.com/orangecatstudiosgh/einkpot-calendar-live/main/pages/2026-12-25/page.bin?rev=e3489e2d31e36973-einkpot-daily-christmas-irwin-v1"
+  "sha256": "95e928bec005a301f003e7389f0a1c5208ec5a6ee5195236d2ea33d01ba11d50",
+  "bitmap_url": "https://raw.githubusercontent.com/orangecatstudiosgh/einkpot-calendar-live/main/pages/2026-12-25/page.bin?rev=95e928bec005a301-english-almanac-v4"
 }
