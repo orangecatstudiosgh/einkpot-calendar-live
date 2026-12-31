@@ -1,19 +1,19 @@
 {
   "schema": 2,
   "date": "2026-12-31",
-  "revision": "dual-colour-physical-test-v1",
+  "revision": "einkpot-daily-new-years-eve-irwin-v1",
   "width": 480,
   "height": 800,
   "planes": {
     "black": {
       "bytes": 48000,
-      "sha256": "31b377433bddea80eda831a46582497873c584aa6f38a17a43e95014d91ad8a9",
-      "bitmap_url": "https://raw.githubusercontent.com/orangecatstudiosgh/einkpot-calendar-live/main/pages/2026-12-31/black-v2.bin?rev=31b377433bddea80"
+      "sha256": "9d7f27e0dc294b5e2cbd2b59059d666516173eb4b2a6fea2210948ac21b75343",
+      "bitmap_url": "https://raw.githubusercontent.com/orangecatstudiosgh/einkpot-calendar-live/main/pages/2026-12-31/einkpot-daily-black-9d7f27e0dc294b5e.bin?rev=9d7f27e0dc294b5e"
     },
     "red": {
       "bytes": 48000,
-      "sha256": "60a8ff7e79faf335ebaf73cf06a05529146459d665b94b994575bf4732a01d64",
-      "bitmap_url": "https://raw.githubusercontent.com/orangecatstudiosgh/einkpot-calendar-live/main/pages/2026-12-31/red-v2.bin?rev=60a8ff7e79faf335"
+      "sha256": "da59f64f2ba29985564940a210eeef3cf4d7c1c7fa4164d8d955449c82547ced",
+      "bitmap_url": "https://raw.githubusercontent.com/orangecatstudiosgh/einkpot-calendar-live/main/pages/2026-12-31/einkpot-daily-red-da59f64f2ba29985.bin?rev=da59f64f2ba29985"
     }
   }
 }
